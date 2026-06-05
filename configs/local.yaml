@@ -1,0 +1,5 @@
+inherits: base.yaml
+runtime:
+  profile: local
+  device: cpu
+  smoke_sample_size: 8

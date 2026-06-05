@@ -1,0 +1,5 @@
+inherits: base.yaml
+runtime:
+  profile: server
+  device: cuda
+  full_run: true

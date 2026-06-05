@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+
+# Local env and credentials
+.env
+.env.*
+!.env.example
+profiles/*.env
+!profiles/*.env.example
+*.token
+*.key
+*.pem
+
+# Data, checkpoints, caches, generated outputs
+data/raw/
+data/processed/
+data/external/
+runs/
+reports/
+outputs/
+artifacts/
+checkpoints/
+hf_cache/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# Third-party source checkout
+third_party/BWformer/
+
+# Notebook/editor/OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx

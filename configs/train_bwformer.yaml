@@ -1,0 +1,4 @@
+train:
+  image_size: 256
+  shot: 500
+  save_every: 5

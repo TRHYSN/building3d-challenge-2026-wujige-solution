@@ -1,0 +1,5 @@
+project:
+  city_name: Tokyo
+  valid_only: true
+data:
+  repo_id: BuildingWorld/BuildingWorld

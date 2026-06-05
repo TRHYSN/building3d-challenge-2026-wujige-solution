@@ -1,0 +1,5 @@
+dataset:
+  city_name: Tokyo
+  allow_patterns:
+    - Tokyo/*
+  expected_wireframe_extension: .obj
